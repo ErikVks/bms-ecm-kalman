@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.p
+slprj/
+*.slxc
+*.autosave
+
+# Data files grandes (use Git LFS)
+*.mat
+*.xlsx
+*.fig
